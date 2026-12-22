@@ -80,3 +80,15 @@ nav a:hover {
     color: yellow;
 }
 
+.project-card {
+    background-color: #f0f4ff;
+    padding: 20px;
+    margin: 15px 0;
+    border-radius: 10px;
+    border-left: 5px solid #2563eb;
+}
+
+.project-card h3 {
+    color: #2563eb;
+}
+
