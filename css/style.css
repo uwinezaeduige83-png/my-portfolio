@@ -92,3 +92,35 @@ nav a:hover {
     color: #2563eb;
 }
 
+/* Responsive Design */
+
+@media screen and (max-width: 600px) {
+
+    body {
+        padding: 10px;
+    }
+
+    .container {
+        padding: 20px;
+        width: auto;
+    }
+
+    h1 {
+        font-size: 26px;
+    }
+
+    nav a {
+        display: inline-block;
+        margin: 8px;
+        font-size: 14px;
+    }
+
+    p {
+        font-size: 15px;
+    }
+
+    .project-card {
+        padding: 15px;
+    }
+}
+
